@@ -16,18 +16,17 @@
 * Once you enter the assignment interface, you have many options to create a class, or create an invite. 
 <img width="800" alt="Screen Shot 2022-03-05 at 5 21 51 PM" src="https://user-images.githubusercontent.com/97317632/156905266-809e6b9c-a5ed-42e8-85b8-0422cc1d870f.png">
 
-
-*Creating a Class: 
-*You can provide the name of your class when creating the class
+ 
+* When creating a class, you can provide its name.
 <img width="800" alt="Screen Shot 2022-03-05 at 5 22 15 PM" src="https://user-images.githubusercontent.com/97317632/156905517-107d2454-32c9-4f49-93a1-d6460808f277.png">
 
-
-*Creating an Assignment:
-*You can provide Assignment Name, due date, and a path to a Grading Script
+* When creating an assignment, you can provide its name, due date, and a path to a Grading Script
 <img width="900" alt="Screen Shot 2022-03-05 at 5 21 51 PM" src="https://user-images.githubusercontent.com/97317632/156905616-6648fb51-2e91-444f-bc7f-ff7c23ae5835.png">
 
-*Creating an Invite:
-*You can give a date for the class to expire, and the invite code will be valid until then 
+* Below is an example of the invocation of a well-formatted grading script. `driver.sh` is a wrapper that takes the name of the assignment to be tested and the directory in which the assignment code is located. In this case, `grade_assignment_one.sh` looks at the output of `main.go`, which is stored in `.`, the same directory as `driver.sh`.
+<img width="800" alt="Capture5" src="https://user-images.githubusercontent.com/61107884/156909186-58673a60-32d0-434a-a3ed-14899adf1fd0.PNG">
+
+* Pictured is how to create an invite. You can give a date for the class to expire, and the invite code will be valid until then.
 <img width="800" alt="Screen Shot 2022-03-05 at 5 20 48 PM" src="https://user-images.githubusercontent.com/97317632/156905702-e251dd24-e627-4489-9f8e-678ab168d2af.png">
 
 
