@@ -6,9 +6,11 @@
  <img width="800" alt="Screen Shot 2022-03-05 at 5 17 25 PM" src="https://user-images.githubusercontent.com/97317632/156905088-587b64ec-4e8a-4b34-9a47-d267e9f5f308.png">
 
 * To register a course, provide a course name, a unique 8 digit UID, and a password greater than 8 characters. If your account is created successfully, it will say success and move you to the professor user interface. 
-<img width="900" alt="Screen Shot 2022-03-05 at 5 20 18 PM" src="https://user-images.githubusercontent.com/97317632/156905690-dd84c97b-6288-404c-a9cd-9a16e6de3007.png">
 
 <img width="549" alt="Screen Shot 2022-03-05 at 5 20 03 PM" src="https://user-images.githubusercontent.com/97317632/156905633-8c7c5948-6edc-4e57-8d52-a4aad934415e.png">
+
+<img width="900" alt="Screen Shot 2022-03-05 at 5 20 18 PM" src="https://user-images.githubusercontent.com/97317632/156905690-dd84c97b-6288-404c-a9cd-9a16e6de3007.png">
+
 
 
 * Once you enter the assignment interface, you have many options to create a class, or create an invite. 
