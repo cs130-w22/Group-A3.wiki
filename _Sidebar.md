@@ -1,0 +1,1 @@
+The Gradebetter user manual.
