@@ -5,6 +5,7 @@
  <img width="800" alt="Screen Shot 2022-03-05 at 5 17 25 PM" src="https://user-images.githubusercontent.com/97317632/156905088-587b64ec-4e8a-4b34-9a47-d267e9f5f308.png">
 
 *To register as a student account, provide the interface with the enrollment id (this should be given to you by your professor to enroll in a specific class), your unique UID, and a strong password 
+
 *Once you create an account successfully, a success message such as the one shown will pop up on the screen 
 <img width="1089" alt="Screen Shot 2022-03-05 at 5 54 28 PM" src="https://user-images.githubusercontent.com/97317632/156906063-20e125ae-8fef-418c-9cf6-a0d6138d6b24.png">
 
