@@ -23,7 +23,7 @@
 * When creating an assignment, you can provide its name, due date, and a path to a Grading Script
 <img width="900" alt="Screen Shot 2022-03-05 at 5 21 51 PM" src="https://user-images.githubusercontent.com/97317632/156905616-6648fb51-2e91-444f-bc7f-ff7c23ae5835.png">
 
-* Below is an example of the invocation of a well-formatted grading script. `driver.sh` is a wrapper that takes the name of the assignment to be tested and the directory in which the assignment code is located. In this case, `grade_assignment_one.sh` looks at the output of `main.go`, which is stored in `.`, the same directory as `driver.sh`.
+* Below is an example of the invocation of a well-formatted grading script. `driver.sh` is a wrapper that takes the name of the assignment to be tested and the directory in which the assignment code is located. In this case, `grade_assignment_one.sh` looks at the output of `main.go`, which is stored in `.`, the same directory as `driver.sh`. The test script shown here is located in https://github.com/cs130-w22/Group-A3/tree/main/backend/testscript.
 <img width="800" alt="Capture5" src="https://user-images.githubusercontent.com/61107884/156909186-58673a60-32d0-434a-a3ed-14899adf1fd0.PNG">
 
 * Pictured is how to create an invite. You can give a date for the class to expire, and the invite code will be valid until then.
