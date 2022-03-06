@@ -13,7 +13,7 @@ To Begin with, it is required to download Go, Node, Yarn, and Make.
 
 To download Go, you can visit https://go.dev/dl/
 
-<img width="1350" alt="Screen Shot 2022-03-05 at 4 33 06 PM" src="https://user-images.githubusercontent.com/97317632/156904253-43120d30-e8aa-41ea-9d16-1a1dab2d06e1.png">
+<img width="800" alt="Screen Shot 2022-03-05 at 4 33 06 PM" src="https://user-images.githubusercontent.com/97317632/156904253-43120d30-e8aa-41ea-9d16-1a1dab2d06e1.png">
 
 To download Yarn, you can visit https://classic.yarnpkg.com/lang/en/docs/install/#mac-stable
 Instructions are further given on the site for downloading Yarn. 
@@ -23,14 +23,13 @@ Instructions are further given on the site for downloading Yarn.
 
 Once all the preliminaries are downloaded, you can build with:
 
-git clone https://github.com/cs130-w22/Group-A3.git gradebetter
-cd gradebetter
-make
-cd dist
-./gradebetter
+Afterwards, run the commands in the following order to build. 
 
-
-
+* 1. > git clone https://github.com/cs130-w22/Group-A3.git gradebetter
+* 2. > cd gradebetter
+* 3. > make
+* 4. > cd dist
+* 5. > ./gradebetter
 
 
 
