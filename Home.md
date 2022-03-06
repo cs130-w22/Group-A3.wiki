@@ -1,2 +1,2 @@
-Welcome to the GradeBetter wiki!
+Welcome to the GradeBetter wiki and user manual!
 
