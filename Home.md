@@ -1,1 +1,2 @@
-Welcome to the Group-A3 wiki!
+Welcome to the GradeBetter wiki!
+Gradebetter
